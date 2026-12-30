@@ -1,6 +1,6 @@
-/* كويزات — offline cache. BUILD=NPeBxlAB */
+/* كويزات — offline cache. BUILD=InfR1YCT */
 var CACHE = 'quiz-' + '__BUILD__';
-var ASSETS = ["./pdf.min.W1eZ5vjG.js","./pdf.worker.qvfMJdw7.js","./plex-ar-400.YBDnQ3OX.woff2","./plex-ar-500.kK72TqXl.woff2","./plex-ar-600.FnNKWtsn.woff2","./plex-ar-700.BMcwtCkn.woff2","./style.qlBXaAOW.css","./app.wa9lZtuq.js","./icon.svg","./manifest.webmanifest","./index.html","./sw.js","./index.html"];
+var ASSETS = ["./pdf.min.W1eZ5vjG.js","./pdf.worker.qvfMJdw7.js","./plex-ar-400.YBDnQ3OX.woff2","./plex-ar-500.kK72TqXl.woff2","./plex-ar-600.FnNKWtsn.woff2","./plex-ar-700.BMcwtCkn.woff2","./style.GyBF5CID.css","./app.gzlmjMMw.js","./icon.svg","./manifest.webmanifest","./index.html","./sw.js","./index.html"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });
